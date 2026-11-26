@@ -1,5 +1,5 @@
 # I will not update any more Repositorys:
-Every repositroy or project by my wont get updates any more for the time being atleast.
+Every repositroy or project by me wont get updates any more for the time being atleast.
  <br>
 
 ## 🌐 Socials:
